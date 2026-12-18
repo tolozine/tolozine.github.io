@@ -37,7 +37,7 @@
     } catch (e) { }
   })();
 </script>
-  <meta name="generator" content="Gridea Pro 1.2.2">
+  <meta name="generator" content="Gridea Pro 1.4.0">
   <title>Freecad导入Stp文件产生异常形状解决办法 | Tolozine‘Blog</title>
   
 <meta property="og:title" content="Freecad导入Stp文件产生异常形状解决办法" />
@@ -46,19 +46,19 @@
 
 <meta name="description" content="从截图看，异常是支架下方一条细长的灰色尖角面。仅凭画面无法判断它是导入后的真实几何，还是 FreeCAD 的显示三角化伪影；还需要检查对应零件和 STEP 文件。 建议按这个顺序排查： 展开模型树里的 _OG000_ASM，逐个隐藏子零件，找出出现尖角的零件。 切到 Part 工作台，选中该零件，运行 Part → Check geometry，并启用 BOPCheck。若检查报告无&amp;hellip;">
 <link rel="canonical" href="https://tolozine.github.io/post/freecaddao-ru-stpwen-jian-chan-sheng-yi-chang-xing-zhuang-jie-jue-ban-fa/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Freecad导入Stp文件产生异常形状解决办法","url":"https://tolozine.github.io/post/freecaddao-ru-stpwen-jian-chan-sheng-yi-chang-xing-zhuang-jie-jue-ban-fa/","description":"从截图看，异常是支架下方一条细长的灰色尖角面。仅凭画面无法判断它是导入后的真实几何，还是 FreeCAD 的显示三角化伪影；还需要检查对应零件和 STEP 文件。 建议按这个顺序排查： 展开模型树里的 _OG000_ASM，逐个隐藏子零件，找出出现尖角的零件。 切到 Part 工作台，选中该零件，运行 Part → Check geometry，并启用 BOPCheck。若检查报告无\u0026hellip;","datePublished":"2026-10-29T15:29:52+08:00","dateModified":"2026-10-29T15:30:54+08:00","author":{"@type":"Person","name":"Tolozine‘Blog"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"/images/avatar.png"},"name":"Tolozine‘Blog"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Freecad导入Stp文件产生异常形状解决办法","url":"https://tolozine.github.io/post/freecaddao-ru-stpwen-jian-chan-sheng-yi-chang-xing-zhuang-jie-jue-ban-fa/","description":"从截图看，异常是支架下方一条细长的灰色尖角面。仅凭画面无法判断它是导入后的真实几何，还是 FreeCAD 的显示三角化伪影；还需要检查对应零件和 STEP 文件。 建议按这个顺序排查： 展开模型树里的 _OG000_ASM，逐个隐藏子零件，找出出现尖角的零件。 切到 Part 工作台，选中该零件，运行 Part → Check geometry，并启用 BOPCheck。若检查报告无\u0026hellip;","datePublished":"2026-10-29T15:29:52+08:00","dateModified":"2026-10-29T15:30:54+08:00","author":{"@type":"Person","name":"tolozine","url":"https://tolozine.github.io/"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://tolozine.github.io/images/avatar.png"},"name":"Tolozine‘Blog"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://tolozine.github.io","name":"Tolozine‘Blog","position":1},{"@type":"ListItem","item":"https://tolozine.github.io/post/freecaddao-ru-stpwen-jian-chan-sheng-yi-chang-xing-zhuang-jie-jue-ban-fa/","name":"Freecad导入Stp文件产生异常形状解决办法","position":2}]}</script>
 <meta property="og:title" content="Freecad导入Stp文件产生异常形状解决办法">
 <meta property="og:description" content="从截图看，异常是支架下方一条细长的灰色尖角面。仅凭画面无法判断它是导入后的真实几何，还是 FreeCAD 的显示三角化伪影；还需要检查对应零件和 STEP 文件。 建议按这个顺序排查： 展开模型树里的 _OG000_ASM，逐个隐藏子零件，找出出现尖角的零件。 切到 Part 工作台，选中该零件，运行 Part → Check geometry，并启用 BOPCheck。若检查报告无&amp;hellip;">
 <meta property="og:url" content="https://tolozine.github.io/post/freecaddao-ru-stpwen-jian-chan-sheng-yi-chang-xing-zhuang-jie-jue-ban-fa/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Tolozine‘Blog">
-<meta property="og:image" content="/images/avatar.png">
+<meta property="og:image" content="https://tolozine.github.io/images/avatar.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="https://tolozine.github.io/post/freecaddao-ru-stpwen-jian-chan-sheng-yi-chang-xing-zhuang-jie-jue-ban-fa/">
 <meta name="twitter:title" content="Freecad导入Stp文件产生异常形状解决办法">
 <meta name="twitter:description" content="从截图看，异常是支架下方一条细长的灰色尖角面。仅凭画面无法判断它是导入后的真实几何，还是 FreeCAD 的显示三角化伪影；还需要检查对应零件和 STEP 文件。 建议按这个顺序排查： 展开模型树里的 _OG000_ASM，逐个隐藏子零件，找出出现尖角的零件。 切到 Part 工作台，选中该零件，运行 Part → Check geometry，并启用 BOPCheck。若检查报告无&amp;hellip;">
-<meta name="twitter:image" content="/images/avatar.png">
+<meta name="twitter:image" content="https://tolozine.github.io/images/avatar.png">
 <meta name="twitter:site" content="@tolozine">
 <meta name="twitter:creator" content="@tolozine">
 </head>
@@ -337,6 +337,6 @@
 
   
 
-<script>console.log("\n%c ✦ Gridea Pro v1.2.2 %c · Theme: flavor-theme v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
+<script>console.log("\n%c ✦ Gridea Pro v1.4.0 %c · Theme: flavor-theme v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
 </body>
 </html>

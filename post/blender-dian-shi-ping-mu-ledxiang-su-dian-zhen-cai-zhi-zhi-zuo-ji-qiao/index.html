@@ -37,7 +37,7 @@
     } catch (e) { }
   })();
 </script>
-  <meta name="generator" content="Gridea Pro 1.2.2">
+  <meta name="generator" content="Gridea Pro 1.4.0">
   <title>Blender 电视屏幕 LED像素点阵材质制作技巧 | Tolozine‘Blog</title>
   
 <meta property="og:title" content="Blender 电视屏幕 LED像素点阵材质制作技巧" />
@@ -46,19 +46,19 @@
 
 <meta name="description" content="目标效果 在电视产品渲染或微距镜头中，普通的 Movie Texture → Emission 往往会让电视屏幕看起来像一块单纯发光的平面，缺少真实屏幕近距离拍摄时能看到的像素结构。 我们希望实现的效果包括： 屏幕内容保持原有颜色与动态； 近距离可以看到密集的 LED / LCD 像素点阵； 像素之间存在细小暗缝； 像素边缘不是绝对硬边，避免过强 CG 感； 相机远离屏幕后，像&amp;hellip;">
 <link rel="canonical" href="https://tolozine.github.io/post/blender-dian-shi-ping-mu-ledxiang-su-dian-zhen-cai-zhi-zhi-zuo-ji-qiao/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Blender 电视屏幕 LED像素点阵材质制作技巧","url":"https://tolozine.github.io/post/blender-dian-shi-ping-mu-ledxiang-su-dian-zhen-cai-zhi-zhi-zuo-ji-qiao/","description":"目标效果 在电视产品渲染或微距镜头中，普通的 Movie Texture → Emission 往往会让电视屏幕看起来像一块单纯发光的平面，缺少真实屏幕近距离拍摄时能看到的像素结构。 我们希望实现的效果包括： 屏幕内容保持原有颜色与动态； 近距离可以看到密集的 LED / LCD 像素点阵； 像素之间存在细小暗缝； 像素边缘不是绝对硬边，避免过强 CG 感； 相机远离屏幕后，像\u0026hellip;","datePublished":"2026-09-21T08:32:47+08:00","dateModified":"2026-09-21T08:32:47+08:00","author":{"@type":"Person","name":"Tolozine‘Blog"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"/images/avatar.png"},"name":"Tolozine‘Blog"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Blender 电视屏幕 LED像素点阵材质制作技巧","url":"https://tolozine.github.io/post/blender-dian-shi-ping-mu-ledxiang-su-dian-zhen-cai-zhi-zhi-zuo-ji-qiao/","description":"目标效果 在电视产品渲染或微距镜头中，普通的 Movie Texture → Emission 往往会让电视屏幕看起来像一块单纯发光的平面，缺少真实屏幕近距离拍摄时能看到的像素结构。 我们希望实现的效果包括： 屏幕内容保持原有颜色与动态； 近距离可以看到密集的 LED / LCD 像素点阵； 像素之间存在细小暗缝； 像素边缘不是绝对硬边，避免过强 CG 感； 相机远离屏幕后，像\u0026hellip;","datePublished":"2026-09-21T08:32:47+08:00","dateModified":"2026-09-21T08:32:47+08:00","author":{"@type":"Person","name":"tolozine","url":"https://tolozine.github.io/"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://tolozine.github.io/images/avatar.png"},"name":"Tolozine‘Blog"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://tolozine.github.io","name":"Tolozine‘Blog","position":1},{"@type":"ListItem","item":"https://tolozine.github.io/post/blender-dian-shi-ping-mu-ledxiang-su-dian-zhen-cai-zhi-zhi-zuo-ji-qiao/","name":"Blender 电视屏幕 LED像素点阵材质制作技巧","position":2}]}</script>
 <meta property="og:title" content="Blender 电视屏幕 LED像素点阵材质制作技巧">
 <meta property="og:description" content="目标效果 在电视产品渲染或微距镜头中，普通的 Movie Texture → Emission 往往会让电视屏幕看起来像一块单纯发光的平面，缺少真实屏幕近距离拍摄时能看到的像素结构。 我们希望实现的效果包括： 屏幕内容保持原有颜色与动态； 近距离可以看到密集的 LED / LCD 像素点阵； 像素之间存在细小暗缝； 像素边缘不是绝对硬边，避免过强 CG 感； 相机远离屏幕后，像&amp;hellip;">
 <meta property="og:url" content="https://tolozine.github.io/post/blender-dian-shi-ping-mu-ledxiang-su-dian-zhen-cai-zhi-zhi-zuo-ji-qiao/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Tolozine‘Blog">
-<meta property="og:image" content="/images/avatar.png">
+<meta property="og:image" content="https://tolozine.github.io/images/avatar.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="https://tolozine.github.io/post/blender-dian-shi-ping-mu-ledxiang-su-dian-zhen-cai-zhi-zhi-zuo-ji-qiao/">
 <meta name="twitter:title" content="Blender 电视屏幕 LED像素点阵材质制作技巧">
 <meta name="twitter:description" content="目标效果 在电视产品渲染或微距镜头中，普通的 Movie Texture → Emission 往往会让电视屏幕看起来像一块单纯发光的平面，缺少真实屏幕近距离拍摄时能看到的像素结构。 我们希望实现的效果包括： 屏幕内容保持原有颜色与动态； 近距离可以看到密集的 LED / LCD 像素点阵； 像素之间存在细小暗缝； 像素边缘不是绝对硬边，避免过强 CG 感； 相机远离屏幕后，像&amp;hellip;">
-<meta name="twitter:image" content="/images/avatar.png">
+<meta name="twitter:image" content="https://tolozine.github.io/images/avatar.png">
 <meta name="twitter:site" content="@tolozine">
 <meta name="twitter:creator" content="@tolozine">
 </head>
@@ -867,6 +867,6 @@ Depth of Field<br />
 
   
 
-<script>console.log("\n%c ✦ Gridea Pro v1.2.2 %c · Theme: flavor-theme v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
+<script>console.log("\n%c ✦ Gridea Pro v1.4.0 %c · Theme: flavor-theme v1.0.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
 </body>
 </html>

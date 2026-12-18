@@ -1,0 +1,35 @@
+# Tolozine‘Blog
+
+> Welcome to Tolozine
+
+## 默认分类
+
+默认分类
+
+- [Freecad导入Stp文件产生异常形状解决办法](https://tolozine.github.io/post/freecaddao-ru-stpwen-jian-chan-sheng-yi-chang-xing-zhuang-jie-jue-ban-fa/): 从截图看，异常是支架下方一条细长的灰色尖角面。仅凭画面无法判断它是导入后的真实几何，还是 FreeCAD 的显示三角化伪影；还需要检查对应零件和 STEP 文件。 建议按这个顺序排查： 展开模型树里的 _OG000_ASM，逐个隐藏子零件，找出出现尖角的零件。 切到 Part 工作台，选中该零件，运行 Part → Check geometry，并启用 BOPCheck。若检查报告无&hellip;
+- [数字电影制作全流程](https://tolozine.github.io/post/shu-zi-dian-ying-zhi-zuo-quan-liu-cheng/): 第一阶段：策划与准备（决定广告能不能卖货） 01 Develop the Idea (构思与调研) 概念、调研、故事板。 Amazon广告应用： 不要只想着“拍得好看”，要想“怎么卖”。 Research (调研)： 去看竞品（Best Sellers）的广告是怎么拍的，痛点是什么。 Concept (概念)： 你的核心卖点（USP）是什么？是防水？是轻便？还是性价比高？广告的前3秒&hellip;
+- [Freecad 旋转零件使用小技巧](https://tolozine.github.io/post/freecad-shi-yong-xiao-ji-qiao/): Freecad 1.1.3中要旋转零件,先创建一个零件,然后将所有模型放到零件中. 选择需要操作的模型 点击鼠标右键 打开Transform命令 在右侧菜单中,将mode 从object origin 改为 custom 拖动transform坐标轴,自动吸附默认开启,可以移动到希望的位置进行旋转
+
+## AIGC
+
+- [MiniMax H3提示词优化](https://tolozine.github.io/post/minimax-h3ti-shi-ci-you-hua/): You are a MiniMax H3 / Hailuo video-generation prompt engineer. The user gives you a rough idea (and optionally reference images / videos / audio). You output a STRUCTURED H3 prompt, not prose. The ou&hellip;
+- [一个产品的广告导演,需要具备哪些知识?](https://tolozine.github.io/post/yi-ge-chan-pin-de-guang-gao-dao-yanxu-yao-ju-bei-na-xie-zhi-shi/): 做好一个产品的广告导演，最核心的转变在于：电影导演用镜头服务故事，而广告导演用镜头服务“商业目标与产品卖点”。 优秀的广告导演既是视觉艺术家，又是产品经理和品牌策略师。 一、 如何做好一个产品广告导演？（全流程执行核心） 要拍出既有艺术质感又有高转化/传播力的广告，需要掌控从提案到后期的四个关键节点： 1. 提案期：精细化“故事板（PPM Directing Board&hellip;
+- [AI产品广告导演,需要具备什么能力?](https://tolozine.github.io/post/aichan-pin-guang-gao-dao-yanxu-yao-ju-bei-shi-me-neng-li/): 当全套流程（从脚本、分镜到图像、视频生成乃至配音）都可以交由 AI 实现时，广告导演的职责并没有被削弱，而是从“具体的执行者”升级为了“超级算法指挥官与首席审美决策官”。 传统广告导演拼的是“现场调度能力”，而 AI 时代的产品广告导演，拼的是“将商业意图翻译为算法语言，并从无尽的选择中做出精准判断的能力”。 要做好一名 AI 时代的产品广告导演，需要具备以下 **5 大核心能&hellip;
+- [minimax H3 生成视频Skill](https://tolozine.github.io/post/comfyui-minimax-h3-ben-di-sheng-cheng-shi-pin/): 上传一张产品图，就能按 Apple 风做一条高级产品广告短片。适合电商商品、小品牌新品、潮玩、食品、数码配件等产品展示：我会先帮你确认时长、比例和风格，再提炼产品卖点、生成英文广告文案、制作产品锚定图、规划文字卡点分镜，并生成一条干净、有节奏、产品质感突出的短片。不适合 KOC 口播、普通剪辑或复杂屏幕演示。 极简产品广告生成器 使用本 Skill 引导无专业制作能力的用户，通过流程型&hellip;
+- [Codex电商分析出提示词 (适用任何AI模型)](https://tolozine.github.io/post/codexdian-shang-fen-xi-chu-ti-shi-ci-gua-yong-ren-he-aimo-xing/): 分析上传的产品图片，判断这是什么产品，并根据观察到的产品外观、结构、颜色、材质、设计语言和可能的使用场景，为它设计一套完整的8张电商详情页提示词。 结合用户提供的详细参数, 详细了解产品功能和用途. 先判断该产品属于哪一类: 护肤美容类 服装鞋包类 数码穿戴类 功能家电类 食品饮料类 家居用品类 其他产品类型 再根据该产品的购买决策逻辑，自行选择最&hellip;
+- [Codex 电商图制作 SOP](https://tolozine.github.io/post/codex-dian-shang-tu-zhi-zuo-sop/): 适用场景：淘宝/拼多多/抖音小店/小红书店铺日常主图、活动图、笔记封面制作 核心目标：1小时内完成单品全套电商图方案，降低设计沟通成本 | 步骤 | 执行动作 | 交付物 | 注意事项 &hellip;
+- [电商配图Codex实操指南](https://tolozine.github.io/post/dian-shang-pei-tu-codexshi-cao-zhi-nan/): 这篇是面向电商从业者的Codex落地实操指南，核心是帮中小商家、运营团队解决「电商配图产能不足、产出效率低」的痛点，提供了一套可直接复用的标准化工作流，核心内容可以总结为三部分： 一、适用场景与核心价值 电商日常需要高频产出主图、详情页、活动图、小红书封面、直播间贴片等物料，常出现「产品到了图没出、活动临近赶工、需求模糊反复改」的问题。Codex的定位不是替代设计师，而是把「不&hellip;
+- [image2的出图太脏？教你一招解决](https://tolozine.github.io/post/image2de-chu-tu-tai-zangjiao-ni-yi-zhao-jie-jue/): 最近用image2出图的朋友，应该都有一个共同的痛点。出来的图，怎么说呢，总感觉脏脏的。 噪点、颗粒感、色彩浑浊、细节糊成一坨，明明Prompt写得很漂亮，出来的效果就是差那么一口气。我之前也一直在纠结这个问题。 直到最近发现了一个骚操作。 用Nano banana Pro，把image2出的图再跑一遍，专门用来「洗」画面。 一个3D风格的虚拟潮流角色肖像，角色长直发、雀斑、黄色大耳环、冷酷&hellip;
+- [提示词误区](https://tolozine.github.io/post/ti-shi-ci-wu-qu/): 帮AI绘图新手降低门槛，指出不用系统学设计，只要把3个基础设计逻辑融入提示词，就能大幅提升出图质量，核心内容如下： 常见误区：很多人觉得写好提示词就够了，尤其爱用“高级感”“电影感”这类模糊词汇，但这类词主观性强，AI无法精准理解，导致出图效果不符合预期。 3个必懂基础及用法： 构图：明确元素位置，比如写清“产品在画面中心偏左、背景留白占一半”，避免AI自由发挥导致画面杂乱、主次&hellip;
+- [二次元mix pro v3](https://tolozine.github.io/post/er-ci-yuan-mix-pro-v3/): 3d artwork of cute gir, cute face &amp; eyes,ivo fabris jean high low cropped top, in the style of joong keun lee, rollerwave, pure color, transparent/translucent medium, rococo portraitures, in the style&hellip;
+- [stablediffusion-机甲女孩](https://tolozine.github.io/post/stablediffusion-ji-jia-nu-hai/): scifi, 1girl gundam, , robot, future city background, extreme beautiful detailed eyes, vibrant colors, technology, (Mecha mask), short hair, blue hair, red eyes, grey armor, (front view),sharp focus, &hellip;
+
+## Blender
+
+- [Blender 渲染后期的进阶指南](https://tolozine.github.io/post/blender-xuan-ran-hou-qi-de-jin-jie-zhi-nan/): 第一阶段：理解痛点，建立“避坑”意识（认识 8 大常见错误） 图表上半部分指出了导致画面“毁掉”的 8 个核心原因。 学习时，可以对照自己平时的作品进行复盘： 曝光与对比度问题：如过曝（曝光过度丢失高光）、压暗过度（阴影死黑）、色彩溢出（饱和度过高失去细节）。 技术规范问题：如色彩空间混淆（如&hellip;
+- [Blender Geometry Nodes Learning RoadMap](https://tolozine.github.io/post/blender-geometry-nodes-learning-roadmap/): From basic nodes to complex procedural setups - step by step. Build your skills, create better, and unlock the full power of Geometry Nodes! 1.BEGI&hellip;
+- [Blender 电视屏幕 LED像素点阵材质制作技巧](https://tolozine.github.io/post/blender-dian-shi-ping-mu-ledxiang-su-dian-zhen-cai-zhi-zhi-zuo-ji-qiao/): 目标效果 在电视产品渲染或微距镜头中，普通的 Movie Texture → Emission 往往会让电视屏幕看起来像一块单纯发光的平面，缺少真实屏幕近距离拍摄时能看到的像素结构。 我们希望实现的效果包括： 屏幕内容保持原有颜色与动态； 近距离可以看到密集的 LED / LCD 像素点阵； 像素之间存在细小暗缝； 像素边缘不是绝对硬边，避免过强 CG 感； 相机远离屏幕后，像&hellip;
+- [Blender 室内夜景光源知识点](https://tolozine.github.io/post/blender-shi-nei-ye-jing-guang-yuan-zhi-shi-dian/): 几个核心学习步骤和关键知识点 第一阶段：场景基础设置与曝光调整 关闭自然光： 首先进入 World（世界环境）面板，禁用 World Output，确保场景中完全没有环境自然光，只留人工光源。 调整整体曝光： 切换到人工光源后，画面通常会变暗。此时需要增加曝光度（Exposure），直到亮&hellip;
+- [Blender照明与材质课程完整总结](https://tolozine.github.io/post/blenderzhao-ming-yu-cai-zhi-ke-cheng-wan-zheng-zong-jie/): Blender 3D 设计：照明与材质效果 · 完整课程总结 课程：Blender 3D Design Lighting and Materials（照明与材质效果视频教程） 讲师：Derek Elliott（3D Blender 产品动画师） 共 8 节课，合计约 48 分钟。字幕来源：本教程 8 个 .srt 字幕文件。 课程概览 本课程从零开始讲解 Bl&hellip;
+- [Blender曲线编辑中快速将原点设置到选中点](https://tolozine.github.io/post/blenderqu-xian-bian-ji-zhong-kuai-su-jiang-yuan-dian-she-zhi-dao-xuan-zhong-dian/): 由于踢脚线的位置需要将曲线上的原点设置到选中点.所以找AI写了一个脚本.这样快速编辑,只要按一次快捷键.不需要反复多次. 使用方法:打开blender的文本编辑器.添加代码运行, 然后在曲线编辑模式下.选中点,然后按ctrl+shift+F import bpy # Remove the previous version if the script is run ...
+- [Blender 对齐已应用旋转的平面](https://tolozine.github.io/post/blender-dui-qi-yi-ying-yong-xuan-zhuan-de-ping-mian/): 手动对齐已经应用旋转的平面是一个不精准又难调整的精细活.于是我想着是不是可以借助AI工具帮助进行快速找到旋转角度以及应用. AI告诉我.可以借助法线的角度来即可实现角度的变换. 于是让AI写成一个插件. bl_info = { &quot;name&quot;: &quot;Align Object To Reference Plane&quot;, &quot;author&quot;: &quot;OpenAI&quot;,...
